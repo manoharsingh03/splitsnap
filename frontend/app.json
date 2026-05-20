@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "SplitSnap",
+    "slug": "splitsnap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "splitsnap",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#080A0F"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.splitsnap.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SplitSnap needs camera to scan bills",
+        "NSPhotoLibraryUsageDescription": "SplitSnap needs photo library to upload bills",
+        "NSContactsUsageDescription": "SplitSnap needs contacts to find friends"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#080A0F"
+      },
+      "package": "com.splitsnap.app",
+      "permissions": ["CAMERA", "READ_CONTACTS", "READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-camera", { "cameraPermission": "Allow SplitSnap to access your camera to scan bills." }],
+      ["expo-contacts", { "contactsPermission": "Allow SplitSnap to access your contacts." }]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}
